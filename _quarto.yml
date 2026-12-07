@@ -19,6 +19,7 @@ book:
 format:
   html:
     theme: cosmo
+    css: credible-answers.css
     toc: true
     toc-depth: 3
     number-sections: true
