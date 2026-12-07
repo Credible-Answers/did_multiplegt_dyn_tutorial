@@ -5,6 +5,14 @@ project:
 book:
   title: "Using did_multiplegt_dyn in four examples based on real datasets"
   author: "de Chaisemartin, Ciccia, Knau, Malézieux, Sow, Arboleda, Angotti, D'Haultfœuille, Li, Fabre & Quispe (2025)"
+  navbar:
+    title: false
+    background: "#205a80"
+    foreground: "#ffffff"
+    collapse: false
+    left:
+      - text: "← Credible Answers home"
+        href: https://credible-answers.github.io/
   chapters:
     - index.qmd
     - text: "Ch. 1 — Deryugina (2017)"
